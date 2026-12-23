@@ -1,4 +1,4 @@
-FROM node:26.13.0-alpine
+FROM node:26.15.1-alpine
 
 LABEL maintainer="Deniz Gurkaynak <dgurkaynak@gmail.com>"
 

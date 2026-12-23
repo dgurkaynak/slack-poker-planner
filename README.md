@@ -83,7 +83,7 @@ docker run -d \
 
 ### Running Manually
 
-Node.js requirement `>= 26.13.0`
+Node.js requirement `>= 26.15.1`
 
 - Clone this repo
 - Install dependencies: `npm i`
